@@ -24,7 +24,17 @@ from day3.contains import result
 
 
 # with open的操作
-with open("test.py.txt", mode="r",encoding="utf-8") as f:
-    data = f.readlines()
-    print(data)
+# with open("test.py.txt", mode="r",encoding="utf-8") as f:
+#     data = f.readlines()
+#     print(data)
+
+# os的操作
+import os
+# 删除操作
+os.remove("test.java")
+# 获取当前的路径
+print(os.getcwd())
+# 创建文件夹
+os.mkdir("test")
+
 
